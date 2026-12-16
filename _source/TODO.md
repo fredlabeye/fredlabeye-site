@@ -12,6 +12,6 @@
 
 ## À faire
 1. **Contrôle après propagation** (caches DNS jusqu'à 3 h, Gandi annonce 12–24 h pour le changement de serveurs de noms) : www et domaine nu en HTTPS, redirection www -> domaine nu (OK le 16/12/2026), mail hello@ (envoi + réception)
-2. **Google Search Console** : ajouter fredlabeye.com (propriété Domaine), envoyer https://fredlabeye.com/sitemap.xml, demander l'indexation de la page d'accueil
+2. ✅ 16/12/2026 **Google Search Console** : propriété Domaine fredlabeye.com créée dans le compte info@jekyllnhyde.com (validée par le TXT google-site-verification chez Gandi — ne jamais le supprimer), sitemap.xml envoyé et lu, réindexation de la page d'accueil demandée
 3. **Reel** : Fred fournit l'export master (ProRes ou H.264 haut débit) → réencoder reel.mp4 (~4–5 Mbit/s, 1080p, avec son) et reel-bg.mp4 (fond, 1080p allégé). Le fichier actuel vient du site d'origine, déjà compressé à 1,45 Mbit/s
 4. Plus tard : supprimer le site du compte Cloudflare s'il existe (sans urgence)
